@@ -16,20 +16,20 @@
 * a `user` (sitter) has many `bookings`
 
 ### `guinea_pigs`
-| column    | data type | details              |
-|:--------- |:--------- |:-------------------- |
-| `id`      | integer   | not null, primary key|
-| `name`    | string    | not null, indexed    |
-| `age`     | string    | not null             |
-| `sex`     | string    | not null             |
-| `owner_id | integer   | not null, indexed    |
+| column    | data type | details                        |
+|:--------- |:--------- |:------------------------------ |
+| `id`      | integer   | not null, primary key          |
+| `name`    | string    | not null, indexed              |
+| `age`     | string    | not null                       |
+| `sex`     | string    | not null                       |
+| `owner_id | integer   | not null, indexed, foreign key |
 * a `guinea_pig` belongs to one `user` (owner)
 * a `guinea_pig` has many `booking`s 
 
 ### `bookings`
 | column       | data type | details                        |
 |:------------ |:--------  |:------------------------------ |
-|`id`          | integer   | not null, primary key          |
+| `id`         | integer   | not null, primary key          |
 | `sitter_id`  | integer   | not null, indexed, foreign key |
 | `owner_id`   | integer   | not null, indexed, foreign key |
 | `gpig_id`    | integer   | not null, indexed, foreign key |
