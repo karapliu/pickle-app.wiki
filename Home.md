@@ -1,1 +1,1 @@
-Welcome to the rover-clone wiki!
+Welcome to the Squeaker wiki!
