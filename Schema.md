@@ -12,19 +12,29 @@
 | `updated_at`      | datetime      | not null                  |
 
 * index on `email`, `session_token`, unique: true
+* a `user` (owner) has many `guinea_pig`s and `bookings`
+* a `user` (sitter) has many `bookings`
 
-### `guinea_pig`
-| column | data type | details |
-|:------ |:--------- |:------- |
-| `id`   | integer | not null, primary key|
+### `guinea_pigs`
+| column    | data type | details              |
+|:--------- |:--------- |:-------------------- |
+| `id`      | integer   | not null, primary key|
+| `name`    | string    | not null, indexed    |
+| `age`     | string    | not null             |
+| `sex`     | string    | not null             |
+| `owner_id | integer   | not null, indexed    |
+* a `guinea_pig` belongs to one `user` (owner)
+* a `guinea_pig` has many `booking`s 
 
 ### `bookings`
-| column       | data type | details               |
-|:------------ |:--------  |:--------------------- |
-|`id`          | integer   | not null, primary key |
-| `sitter_id`  | integer   | not null              |
-| `owner_id`   | integer   | not null              |
-| `start_date` | datetime  | not null              |
-| `end_date`   | datetime  | not null              |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
+| column       | data type | details                        |
+|:------------ |:--------  |:------------------------------ |
+|`id`          | integer   | not null, primary key          |
+| `sitter_id`  | integer   | not null, indexed, foreign key |
+| `owner_id`   | integer   | not null, indexed, foreign key |
+| `gpig_id`    | integer   | not null, indexed, foreign key |
+| `start_date` | datetime  | not null                       |
+| `end_date`   | datetime  | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* a booking belongs_to a sitter (`user`), owner (`user`), and a guinea pig (`guinea_pig`)
