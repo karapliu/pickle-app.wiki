@@ -20,7 +20,7 @@
 * Input booking information (type of service, date, pet information, message)
 * Bookings will show up in dashboard under Upcoming Stays
 * Can cancel/reschedule bookings
-### 6. Dashboard (1 days)
+### 6. Dashboard (1 day)
 * Shows pending requests, upcoming stays, past stays 
 ### 7. Production README
 #### [BONUS] Reviews
