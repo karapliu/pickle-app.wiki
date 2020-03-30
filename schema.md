@@ -8,6 +8,7 @@
 | `session_token`   | string        | not null, indexed, unique |
 | `first_name`      | string        | not null                  |
 | `last_name`       | string        | not null                  |
+| `location`        | string        | not null                  |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
