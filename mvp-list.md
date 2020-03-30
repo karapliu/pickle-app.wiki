@@ -22,9 +22,9 @@
 * Can cancel/reschedule bookings
 ### 6. Dashboard (1 days)
 * Shows pending requests, upcoming stays, past stays 
-### [BONUS] Reviews
-### [BONUS] Messaging
-### [BONUS] Edit information
-### [BONUS] Calendar
 ### 7. Production README
+#### [BONUS] Reviews
+#### [BONUS] Messaging
+#### [BONUS] Edit information
+#### [BONUS] Calendar
 
