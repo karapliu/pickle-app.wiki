@@ -1,5 +1,5 @@
 # MVP List
-**Pickle**, a [rover](https://www.rover.com/) clone, is an online marketplace that allows users to buy and sell guinea pig care services, such as boarding and grooming. 
+**Pickle**, a [Rover](https://www.rover.com/) clone, is an online marketplace that allows users to buy and sell guinea pig care services, such as boarding and grooming. 
 
 ### 1. Hosting on Heroku
 ### 2. Account creation, login, and guest/demo login (1.5 days)
