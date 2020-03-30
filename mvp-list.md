@@ -23,8 +23,5 @@
 ### 6. Dashboard (1 day)
 * Shows pending requests, upcoming stays, past stays 
 ### 7. Production README
-#### [BONUS] Reviews
-#### [BONUS] Messaging
-#### [BONUS] Edit information
-#### [BONUS] Calendar
+#### [BONUS] Reviews, Messaging, Edit information, Calendar
 
