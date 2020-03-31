@@ -31,11 +31,11 @@
 | column       | data type | details                        |
 |:------------ |:--------  |:------------------------------ |
 | `id`         | integer   | not null, primary key          |
+| `start_date` | datetime  | not null                       |
+| `end_date`   | datetime  | not null                       |
 | `sitter_id`  | integer   | not null, indexed, foreign key |
 | `owner_id`   | integer   | not null, indexed, foreign key |
 | `gpig_id`    | integer   | not null, indexed, foreign key |
-| `start_date` | datetime  | not null                       |
-| `end_date`   | datetime  | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * a booking belongs_to a sitter (`user`), owner (`user`), and a guinea pig (`guinea_pig`)
