@@ -1,4 +1,4 @@
-### `users`
+### `members`
 
 | column            | data type     | details                   |
 |:----------------- |:------------- |:------------------------- |
@@ -13,8 +13,8 @@
 | `updated_at`      | datetime      | not null                  |
 
 * index on `email`, `session_token`, unique: true
-* a `user` (owner) has many `guinea_pig`s and `bookings`
-* a `user` (sitter) has many `bookings`
+* a `member` (owner) has many `guinea_pig`s and `bookings`
+* a `member` (sitter) has many `bookings`
 
 ### `guinea_pigs`
 | column    | data type | details                        |
@@ -24,7 +24,7 @@
 | `age`     | string    | not null                       |
 | `sex`     | string    | not null                       |
 | `owner_id | integer   | not null, indexed, foreign key |
-* a `guinea_pig` belongs to one `user` (owner)
+* a `guinea_pig` belongs to one `member` (owner)
 * a `guinea_pig` has many `booking`s 
 
 ### `bookings`
@@ -38,4 +38,4 @@
 | `gpig_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-* a booking belongs_to a sitter (`user`), owner (`user`), and a guinea pig (`guinea_pig`)
+* a booking belongs_to a sitter (`member`), owner (`member`), and a guinea pig (`guinea_pig`)
