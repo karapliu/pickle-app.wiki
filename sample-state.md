@@ -1,7 +1,7 @@
 ```javascript
 {
   entities: {
-    guinea_pig: {
+    guinea_pigs: {
       10: {
         id: 10, 
         name: pickle, 
