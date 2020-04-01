@@ -31,7 +31,7 @@
         owner_id: 3
       }
     },
-    users: {
+    members: {
       1: {
         id: 1, 
         email: karaliu@gmail.com,
