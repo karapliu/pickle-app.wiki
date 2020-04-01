@@ -1,0 +1,36 @@
+## HTML
+* `GET /StaticPagesController#root`
+
+## API Endpoints
+### `session`
+| Route                 | Details |
+|:--------------------- |:------- |
+| `POST /api/session`   | Log in  |
+| `DELETE /api/session` | Log out |
+
+### `members`
+| Route                 | Details                |
+|:--------------------- |:---------------------- |
+| `GET /api/members`    | For the Search feature |
+| `GET /api/members/:id | Member's profile       |
+| `POST /api/members`   | Sign up                |
+
+### `guinea_pigs`
+| Route                               | Details                      |
+|:----------------------------------- |:---------------------------- |
+| `GET /api/members/:id/guinea_pigs`  | Returns member's guinea pigs |
+| `POST /api/members/:id/guinea_pigs` | Add a guinea pig             |
+
+### `bookings` 
+| Route                            | Details                   |
+|:-------------------------------- |:------------------------- |
+| `GET /api/bookings`              | Returns member's bookings |
+| `GET /api/bookings/:id`          | Returns one booking       |
+| `POST /api/members/:id/bookings` | Create a booking          |
+| `PATCH /api/bookings/:id`        | Edit a booking            |
+| `DELETE /api/bookings/:id`       | Cancel a booking          |
+
+
+
+
+
