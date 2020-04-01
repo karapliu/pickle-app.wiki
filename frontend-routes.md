@@ -20,4 +20,5 @@ The following routes, defined in `App`, will render components between `NavBar` 
 | `/account`                             | `Dashboard`                      | Member dashboard      |
 | `/account/bookings`                    | `BookingIndex`                   | Members's bookings    |
 | `/account/bookings/:bookingId/edit`    | `ContactForm`                    | Edit/cancel a booking |
+| `/account/gpig/add`                    | `GuineaPigForm`                  | Add a guinea pig      |
 
