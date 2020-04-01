@@ -5,7 +5,7 @@
 ### 2. Account creation, login, and guest/demo login (1.5 days)
 * Visitors can sign up, log in, and log out
 * Visitors can use demo login to explore the site features as a member
-* Visitors will have limited features when not logged in (can't book/provide services or write reviews)
+* Visitors will have limited features when not logged in (can't book/provide services or access dashboard)
 ### 3. Profiles (2 days)
 * Members have profile pages
 * Includes member information (about me, preferences, location, availability)
@@ -25,5 +25,5 @@
 * Shows member's guinea pigs
 * Member's can add guinea pigs
 ### 7. Production README
-#### [BONUS] Reviews, Messaging, Edit information, Calendar
+#### [BONUS] Reviews, Messaging, Calendar
 
