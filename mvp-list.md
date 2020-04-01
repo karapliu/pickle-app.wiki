@@ -22,7 +22,7 @@
 * Can cancel/reschedule bookings
 ### 6. Dashboard (1 day)
 * Shows pending requests, upcoming stays, past stays 
-* Shows `member`'s guinea pigs
+* Shows `member`'s `guinea_pig`s
 ### 7. Production README
 #### [BONUS] Reviews, Messaging, Edit information, Calendar
 
