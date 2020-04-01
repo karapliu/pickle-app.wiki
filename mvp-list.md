@@ -23,6 +23,7 @@
 ### 6. Dashboard (1 day)
 * Shows pending requests, upcoming stays, past stays 
 * Shows member's guinea pigs
+* Member's can add guinea pigs
 ### 7. Production README
 #### [BONUS] Reviews, Messaging, Edit information, Calendar
 
