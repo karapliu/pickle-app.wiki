@@ -1,4 +1,4 @@
-Welcome to the Pickle wiki!
+Welcome to the Pickle App wiki!
 
 ## Pickle Design Documents
 [Live link will go here]
