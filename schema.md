@@ -8,6 +8,7 @@
 | `session_token`   | string        | not null, indexed, unique |
 | `first_name`      | string        | not null                  |
 | `last_name`       | string        | not null                  |
+| `img_url`         | string        | not null                  |
 | `location`        | string        | not null                  |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
@@ -23,6 +24,7 @@
 | `name`    | string    | not null, indexed              |
 | `age`     | string    | not null                       |
 | `sex`     | string    | not null                       |
+| `img_url` | string    | not null                       |
 | `owner_id | integer   | not null, indexed, foreign key |
 * a `guinea_pig` belongs to one `member` (owner)
 * a `guinea_pig` has many `booking`s 
