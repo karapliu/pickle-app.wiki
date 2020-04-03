@@ -35,7 +35,6 @@
 | `end_date`   | datetime  | not null                       |
 | `sitter_id`  | integer   | not null, indexed, foreign key |
 | `owner_id`   | integer   | not null, indexed, foreign key |
-| `gpig_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * a booking belongs_to a sitter (`member`), owner (`member`), and a guinea pig (`guinea_pig`)
