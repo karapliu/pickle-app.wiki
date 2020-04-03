@@ -66,16 +66,14 @@
         startDate: 2030-11-14 07:30:00, 
         endDate: 2030-11-20 20:00:00, 
         sitterId: 1, 
-        ownerId: 2, 
-        gpigId: 11
+        ownerId: 2
       }
       21: {
         id: 21, 
         startDate: 2030-12-01 10:00:00, 
         endDate: 2030-12-20 10:00:00, 
         sitterId: 3, 
-        ownerId: 1, 
-        gpigId: 10
+        ownerId: 1
       }
     }
   }
