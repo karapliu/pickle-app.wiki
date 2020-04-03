@@ -8,8 +8,7 @@
 | `session_token`   | string        | not null, indexed, unique |
 | `first_name`      | string        | not null                  |
 | `last_name`       | string        | not null                  |
-| `img_url`         | string        | not null                  |
-| `location`        | string        | not null                  |
+| `zipcode`         | integer       | not null                  |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
@@ -19,13 +18,12 @@
 
 ### `guinea_pigs`
 | column    | data type | details                        |
-|:--------- |:--------- |:------------------------------ |
-| `id`      | integer   | not null, primary key          |
-| `name`    | string    | not null, indexed              |
-| `age`     | string    | not null                       |
-| `sex`     | string    | not null                       |
-| `img_url` | string    | not null                       |
-| `owner_id | integer   | not null, indexed, foreign key |
+|:---------- |:--------- |:------------------------------ |
+| `id`       | integer   | not null, primary key          |
+| `name`     | string    | not null, indexed              |
+| `age`      | string    | not null                       |
+| `sex`      | string    | not null                       |
+| `owner_id` | integer   | not null, indexed, foreign key |
 * a `guinea_pig` belongs to one `member` (owner)
 * a `guinea_pig` has many `booking`s 
 
