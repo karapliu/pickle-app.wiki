@@ -9,12 +9,12 @@
 | `DELETE /api/session` | Log out |
 
 ### `members`
-| Route                 | Details                |
-|:--------------------- |:---------------------- |
-| `GET /api/members`    | For the Search feature |
-| `GET /api/members/:id | Member's profile       |
-| `POST /api/members`   | Sign up                |
-
+| Route                  | Details                |
+|:---------------------- |:---------------------- |
+| `GET /api/members`     | For the Search feature |
+| `GET /api/members/:id` | Member's profile       |
+| `POST /api/members`    | Sign up                |
+ 
 ### `guinea_pigs`
 | Route                               | Details                      |
 |:----------------------------------- |:---------------------------- |
