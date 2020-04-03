@@ -10,7 +10,7 @@ How the components are organized:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 | Route                               | Components                       | Details               |
 |:----------------------------------  |:-------------------------------- |:--------------------- |
-| `/`                                 | `Home`                           | Home                  |
+| `/`                                 | `Home` <br> `SearchForm`         | Home                  |
 | `/login`                            | `SessionForm`                    | Log in                |
 | `/signup`                           | `SignUpForm`                     | Sign up               |
 | `/search/`                          | `SearchForm`                     | Searching for service |
