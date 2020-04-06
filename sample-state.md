@@ -84,6 +84,6 @@
     login: ["Incorrect username/password combination"],
     bookingForm: ["Required fields cannot be blank"]
   },
-  session: { currentUserId: 1 }
+  session: { currentMemberId: 1 }
 }
 ```
