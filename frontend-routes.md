@@ -11,7 +11,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 | Route                               | Components                       | Details               |
 |:----------------------------------  |:-------------------------------- |:--------------------- |
 | `/`                                 | `Home` <br> `SearchForm`         | Home                  |
-| `/login`                            | `SessionForm`                    | Log in                |
+| `/signin`                           | `SignInForm`                     | Sign in               |
 | `/signup`                           | `SignUpForm`                     | Sign up               |
 | `/search/`                          | `SearchForm`                     | Searching for service |
 | `/search/:searchResult` (?)         | `SearchForm` <br> `ProfileIndex` | Search results        |
