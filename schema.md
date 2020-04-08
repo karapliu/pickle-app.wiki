@@ -7,7 +7,7 @@
 | `email`           | string        | not null, indexed, unique |
 | `zipcode`         | integer       | not null                  |
 | `about_me`        | text          |                           |
-| `hosting_pref`    | integer       |                           |
+| `hosting_max`     | integer       |                           |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | datetime      | not null                  |
