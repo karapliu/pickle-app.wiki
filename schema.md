@@ -21,7 +21,8 @@
 | column       | data type | details                        |
 |:------------ |:--------- |:------------------------------ |
 | `id`         | integer   | not null, primary key          |
-| `name`       | string    | not null                       |
+| `type`       | string    | not null                       |
+| `price       | integer   | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * a `service` has many `member`s
