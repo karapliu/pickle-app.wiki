@@ -17,7 +17,7 @@
 * a `member` (sitter) has many `bookings`
 
 ### `guinea_pigs`
-| column    | data type | details                        |
+| column    | data type | details                         |
 |:---------- |:--------- |:------------------------------ |
 | `id`       | integer   | not null, primary key          |
 | `name`     | string    | not null, indexed              |
