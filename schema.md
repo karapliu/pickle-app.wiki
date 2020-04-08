@@ -22,7 +22,6 @@
 |:------------ |:--------- |:------------------------------ |
 | `id`         | integer   | not null, primary key          |
 | `type`       | string    | not null                       |
-| `price       | integer   | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * a `service` has many `member`s
@@ -31,6 +30,7 @@
 | column       | data type | details                        |
 |:------------ |:--------- |:------------------------------ |
 | `id`         | integer   | not null, primary key          |
+| `price`      | integer   | not null                       |
 | `member_id`  | integer   | not null, indexed, foreign_key |
 | `service_id` | integer   | not null, indexed, foreign_key |
 | `created_at` | datetime  | not null                       |
