@@ -16,10 +16,12 @@
 | `POST /api/members`    | Sign up                |
 
 ### `services`
-| Route                            | Details                               |
-|:-------------------------------- |:------------------------------------- |
-| `GET /api/members/:id/services`  | Returns a member's services & pricing |
-| `POST /api/services`             | Add a service                         |
+| Route                              | Details                               |
+|:---------------------------------- |:------------------------------------- |
+| `GET /api/members/:id/services`    | Returns a member's services & pricing |
+| `POST /api/members_services`       | Add a service                         |
+| `PATCH /api/members_services/:id`  | Edit a service                        |
+| `DELETE /api/members_services/:id` | Delete a service                      |
  
 ### `guinea_pigs`
 | Route                               | Details                      |
