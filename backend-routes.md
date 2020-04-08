@@ -19,13 +19,13 @@
 | Route                            | Details.                              |
 |:-------------------------------- |:------------------------------------- |
 | `GET /api/members/:id/services`  | Returns a member's services & pricing |
-| `POST /api/members/:id/services` | Add a service                         |
+| `POST /api/services`             | Add a service                         |
  
 ### `guinea_pigs`
 | Route                               | Details                      |
 |:----------------------------------- |:---------------------------- |
 | `GET /api/members/:id/guinea_pigs`  | Returns member's guinea pigs |
-| `POST /api/members/:id/guinea_pigs` | Add a guinea pig             |
+| `POST /api/guinea_pigs`             | Add a guinea pig             |
 
 ### `bookings` 
 | Route                            | Details                   |
