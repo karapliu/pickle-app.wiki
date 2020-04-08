@@ -16,7 +16,7 @@
 | `POST /api/members`    | Sign up                |
 
 ### `services`
-| Route                            | Details.                              |
+| Route                            | Details                               |
 |:-------------------------------- |:------------------------------------- |
 | `GET /api/members/:id/services`  | Returns a member's services & pricing |
 | `POST /api/services`             | Add a service                         |
