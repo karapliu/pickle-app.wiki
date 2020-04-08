@@ -64,6 +64,12 @@
         bookingIds: [21]
       }
     }, 
+    services: {
+      30: {
+        id: 30, 
+        memberId: 1,
+        type: 'Guinea Pig Boarding'
+        price: 60, 
     bookings: {
       20: {
         id: 20, 
