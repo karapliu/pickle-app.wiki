@@ -4,28 +4,28 @@
     guineaPigs: {
       10: {
         id: 10, 
-        name: pickle, 
+        name: Pickle, 
         age: 3, 
         sex: F, 
         ownerId: 1
       }, 
       11: {
         id: 11, 
-        name: charlie, 
+        name: Charlie, 
         age: 5, 
         sex: M, 
         ownerId: 2
       }, 
       12: {
         id: 12, 
-        name: squeegee, 
+        name: Squeegee, 
         age: 1, 
         sex: M, 
         ownerId: 1
       },
       13: {
         id: 13, 
-        name: muffy, 
+        name: Muffy, 
         age: 3, 
         sex: F, 
         ownerId: 3
@@ -35,27 +35,31 @@
       1: {
         id: 1, 
         email: karaliu@gmail.com,
-        firstName: kara,
-        lastName: liu, 
-        location: 10001, 
+        firstName: Kara,
+        lastName: Liu, 
+        zipcode: 10001, 
+        aboutMe: "I love guinea pigs!",
+        hostingMax: 3,
         guineaPigIds: [10, 12],
         bookingIds: [20, 21]
       },
       2: {
         id: 2, 
         email: angelaliu@gmail.com, 
-        firstName: angela, 
-        lastName: liu, 
-        location: 10012, 
+        firstName: Angela, 
+        lastName: Liu, 
+        zipcode: 10012, 
         guineaPigIds: [11],
         bookingIds: [20]
       },
       3: {
         id: 3, 
         email: cindyliao@gmail.com, 
-        firstName: cindy, 
-        lastName: liao, 
-        location: 10007, 
+        firstName: Cindy, 
+        lastName: Liao, 
+        zipcode: 10007, 
+        aboutMe: "Gpigs for life",
+        hostingMax: 2,
         guineaPigIds: [13],
         bookingIds: [21]
       }
