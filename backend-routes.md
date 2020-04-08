@@ -14,6 +14,12 @@
 | `GET /api/members`     | For the Search feature |
 | `GET /api/members/:id` | Member's profile       |
 | `POST /api/members`    | Sign up                |
+
+### `services`
+| Route                            | Details.                              |
+|:-------------------------------- |:------------------------------------- |
+| `GET /api/members/:id/services`  | Returns a member's services & pricing |
+| `POST /api/members/:id/services` | Add a service                         |
  
 ### `guinea_pigs`
 | Route                               | Details                      |
