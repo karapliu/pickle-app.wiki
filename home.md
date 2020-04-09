@@ -1,7 +1,7 @@
 Welcome to the Pickle App wiki!
 
 ## Pickle Design Documents
-[Live link will go here]
+[Pickle](https://pickle-gpig-app.herokuapp.com/#/)
 
 ➪ [MVP List](https://github.com/karapliu/pickle-app/wiki/mvp-list) <br>
 ➪ [Schema](https://github.com/karapliu/pickle-app/wiki/schema) <br>
