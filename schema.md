@@ -6,6 +6,7 @@
 | `last_name`       | string        | not null                  |
 | `email`           | string        | not null, indexed, unique |
 | `zipcode`         | integer       | not null                  |
+| `headline`        | string        |                           |
 | `about_me`        | text          |                           |
 | `hosting_max`     | integer       |                           |
 | `password_digest` | string        | not null                  |
@@ -53,14 +54,16 @@
 * a `guinea_pig` belongs to one `member` (owner)
 
 ### `bookings`
-| column       | data type | details                        |
-|:------------ |:--------  |:------------------------------ |
-| `id`         | integer   | not null, primary key          |
-| `start_date` | datetime  | not null                       |
-| `end_date`   | datetime  | not null                       |
-| `sitter_id`  | integer   | not null, indexed, foreign key |
-| `owner_id`   | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-* index on `sitter_id`, `owner_id`
+| column               | data type | details                        |
+|:-------------------- |:--------  |:------------------------------ |
+| `id`                 | integer   | not null, primary key          |
+| `start_date`         | datetime  | not null                       |
+| `end_date`           | datetime  | not null                       |
+| `message`            | text      |                                |
+| `sitter_id`          | integer   | not null, indexed, foreign key |
+| `owner_id`           | integer   | not null, indexed, foreign key |
+| `members_service_id` | integer.  | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+* index on `sitter_id`, `owner_id`, `members_service_id`
 * a booking belongs_to a sitter (`member`) and an owner (`member`)
