@@ -10,20 +10,20 @@
 * Members have profile pages
 * Includes member information (about me, preferences, location, availability)
 * Includes photos of member
-### 4. Search (04/13/2020, 2 days)
-* Visitors can search for services
-* Allows input filters (type of service, location, date, sort by)
-* Displays map the visitor can use to change location 
-* Displays list of profiles that fall under the filter criteria (name, photo, rating, top review, pricing)
+### 4. Dashboard (04/17/2020, 2 days)
+* Shows pending requests, upcoming stays, past stays 
+* Shows member's guinea pigs
+* Member's can add guinea pigs
 ### 5. Bookings (04/15/2020, 1.5 days)
 * Members can contact service providers to book a service
 * Input booking information (type of service, date, pet information, message)
 * Bookings will show up in dashboard
 * Can cancel/reschedule bookings
-### 6. Dashboard (04/17/2020, 2 days)
-* Shows pending requests, upcoming stays, past stays 
-* Shows member's guinea pigs
-* Member's can add guinea pigs
+## 6. Search (04/13/2020, 2 days)
+* Visitors can search for services
+* Allows input filters (type of service, location, date, sort by)
+* Displays map the visitor can use to change location 
+* Displays list of profiles that fall under the filter criteria (name, photo, rating, top review, pricing)
 ### 7. Production README (04/17/2020, 0.5 days)
 #### [BONUS] Reviews, Messaging, Calendar
 
